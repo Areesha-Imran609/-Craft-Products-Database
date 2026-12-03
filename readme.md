@@ -39,3 +39,30 @@ products
 
 ## Project Purpose
 The purpose of this project is to learn MySQL database creation, table design, and inserting sample product data.
+
+
+## Task 2: Frontend Catalog Interface
+
+Created a responsive Craft House frontend using PHP, HTML, CSS, and Bootstrap 5.
+
+### Features
+- Responsive navigation bar
+- Craft House header
+- Bootstrap 5 product card grid
+- Reusable product cards
+- Product image placeholders
+- Responsive footer
+
+### Technologies Used
+- HTML5
+- CSS3
+- PHP
+- Bootstrap 5
+- VS Code
+- XAMPP
+
+### How to Run
+1. Place the project folder inside XAMPP's htdocs directory.
+2. Start Apache from XAMPP Control Panel.
+3. Open the browser.
+4. Visit: `http://localhost/craft-products-db/`
