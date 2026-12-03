@@ -1,68 +1,73 @@
-# Craft Products Database
+# Lahore Craft House – Product Catalog
 
 ## Project Overview
-This project is a simple MySQL database for storing craft product information.
 
-## Technologies Used
-- XAMPP
-- MySQL
-- phpMyAdmin
-- Visual Studio Code
+The Lahore Craft House Product Catalog is a web-based interface designed to showcase handmade craft products in an organized and attractive way. It provides customers with an easy way to browse products and view their basic details through a clean and responsive layout.
 
-## Database Name
-craft_store
+---
 
-## Table Name
-products
+## Task 1: Database Schema and Environment Setup
 
-## Table Columns
-1. product_id
-2. name
-3. description
-4. price
-5. image_url
+### Database Details
 
-## Sample Products
+Created a MySQL database named `craft_store` with a table named `products` to store craft product information.
+
+### Table Structure
+
+The products table contains the following fields:
+
+- `product_id` – Unique ID for each product.
+- `name` – Product name.
+- `description` – Product details.
+- `price` – Product price.
+- `image_url` – Product image path.
+
+### Sample Data
+
+Added five sample craft products:
+
 - Handmade Card
 - Paper Flower
 - Keychain
 - Gift Box
 - Wall Decor
 
-## How to Import the Database
-1. Start Apache and MySQL in XAMPP.
-2. Open phpMyAdmin using http://localhost/phpmyadmin.
-3. Click the Import tab.
-4. Select the database.sql file.
-5. Click Import or Go.
-6. Open the craft_store database and check the products table.
+### Database File
 
-## Project Purpose
-The purpose of this project is to learn MySQL database creation, table design, and inserting sample product data.
+- `database.sql` – Contains the SQL queries for database creation, table structure, and sample product records.
 
+---
 
 ## Task 2: Frontend Catalog Interface
 
-Created a responsive Craft House frontend using PHP, HTML, CSS, and Bootstrap 5.
-
 ### Features
-- Responsive navigation bar
-- Craft House header
-- Bootstrap 5 product card grid
-- Reusable product cards
-- Product image placeholders
-- Responsive footer
+
+- Responsive navigation bar with Home, Products, and Contact links.
+- Lahore Craft House header section.
+- Bootstrap 5 responsive product card grid.
+- Reusable product card component.
+- Product image placeholders.
+- Responsive footer.
 
 ### Technologies Used
+
 - HTML5
 - CSS3
 - PHP
 - Bootstrap 5
-- VS Code
 - XAMPP
+- Visual Studio Code
 
-### How to Run
-1. Place the project folder inside XAMPP's htdocs directory.
-2. Start Apache from XAMPP Control Panel.
-3. Open the browser.
-4. Visit: `http://localhost/craft-products-db/`
+### How to Run the Project
+
+1. Place the project folder inside the XAMPP `htdocs` directory.
+2. Start Apache from the XAMPP Control Panel.
+3. Open your web browser.
+4. Visit the following address:
+
+   `http://localhost/craft-products-db/`
+
+---
+
+**Project:** Lahore Craft House Product Catalog
+
