@@ -71,3 +71,28 @@ Added five sample craft products:
 
 **Project:** Lahore Craft House Product Catalog
 
+## Task 3: Website Deployment
+
+### Deployment Platform
+InfinityFree (Free Web Hosting)
+
+### Live Website
+https://lahorecrafthouse.infinityfree.me
+
+### Deployment Description
+The Lahore Craft House Product Catalog website was successfully deployed using InfinityFree hosting.
+
+The project files, including PHP, CSS, and product images, were uploaded to the hosting server. A MySQL database was created on InfinityFree, and the existing product data was imported into the online database.
+
+The PHP database connection was updated with the hosting credentials to connect the website with the online database.
+
+### Deployment Features
+- Website hosted successfully on InfinityFree.
+- MySQL database configured on the hosting server.
+- Five product records imported successfully.
+- Product images uploaded and displayed correctly.
+- PHP and MySQL database connection tested.
+- Live website tested successfully.
+
+### Result
+The Lahore Craft House Product Catalog is now accessible online, and all five products with their images and details are displaying correctly.
