@@ -1,3 +1,9 @@
+<?php
+include 'db.php';
+
+$sql = "SELECT * FROM products";
+$result = mysqli_query($conn, $sql);
+?>
 
 <!DOCTYPE html>
 <html lang="en">
@@ -12,6 +18,7 @@
     <!-- Custom CSS -->
     <link rel="stylesheet" href="style.css">
 </head>
+
 <body>
 
 <!-- Navigation Bar -->
@@ -56,45 +63,65 @@
         <p class="text-muted">Explore our handmade collection</p>
     </div>
 
-    <?php
-    $products = [
-        "Handmade Card",
-        "Paper Flower",
-        "Keychain",
-        "Gift Box",
-        "Wall Decor",
-        "Handmade Craft"
-    ];
-    ?>
-
     <div class="row g-4">
 
-        <?php foreach ($products as $product) { ?>
+        <?php if ($result && mysqli_num_rows($result) > 0) { ?>
 
-            <div class="col-12 col-sm-6 col-lg-4">
+            <?php while ($product = mysqli_fetch_assoc($result)) { ?>
 
-                <div class="card product-card h-100">
+                <div class="col-12 col-sm-6 col-lg-4">
 
-                    <div class="product-placeholder">
-                        Product Image
-                    </div>
+                    <div class="card product-card h-100">
 
-                    <div class="card-body text-center">
-                        <h5 class="card-title">
-                            <?php echo $product; ?>
-                        </h5>
+                        <div class="product-placeholder">
 
-                        <p class="card-text text-muted">
-                            Beautiful handmade craft product.
-                        </p>
+                            <?php if (!empty($product['image_url'])) { ?>
 
-                        <a href="#" class="btn btn-dark">
-                            View Product
-                        </a>
+                                <img
+                                    src="<?php echo htmlspecialchars($product['image_url']); ?>"
+                                    alt="<?php echo htmlspecialchars($product['name']); ?>"
+                                    style="width:100%; height:190px; object-fit:cover;"
+                                    onerror="this.style.display='none';"
+                                >
+
+                            <?php } else { ?>
+
+                                Product Image
+
+                            <?php } ?>
+
+                        </div>
+
+                        <div class="card-body text-center">
+
+                            <h5 class="card-title">
+                                <?php echo htmlspecialchars($product['name']); ?>
+                            </h5>
+
+                            <p class="card-text text-muted">
+                                <?php echo htmlspecialchars($product['description']); ?>
+                            </p>
+
+                            <p class="fw-bold">
+                                Rs. <?php echo number_format((float)$product['price'], 2); ?>
+                            </p>
+
+                            <a href="#" class="btn btn-dark">
+                                View Product
+                            </a>
+
+                        </div>
+
                     </div>
 
                 </div>
 
+            <?php } ?>
+
+        <?php } else { ?>
+
+            <div class="col-12 text-center">
+                <p>No products available.</p>
             </div>
 
         <?php } ?>
