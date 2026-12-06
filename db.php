@@ -1,13 +1,16 @@
 <?php
-$servername = "sql113.infinityfree.com";
-$username = "if0_43618264";
-$password = "GIRCuVDeUai8n0";
-$database = "if0_43618264_craft_store";
 
+$servername = "localhost";
+$username = "root";
+$password = "GIRCuVDeUai8n0";
+$database = "craft-store";
+
+// Connect to MySQL database
 $conn = mysqli_connect($servername, $username, $password, $database);
 
+// Check database connection
 if (!$conn) {
     die("Database connection failed: " . mysqli_connect_error());
 }
-?>
 
+?>
